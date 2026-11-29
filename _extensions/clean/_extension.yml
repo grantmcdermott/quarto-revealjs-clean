@@ -15,8 +15,5 @@ contributes:
       html-math-method:
         method: mathjax
         url: "https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"
-      include-before-body:
-        - text: |
-            <script src="mathjax-config.js"></script>
-      format-resources:
-        - mathjax-config.js
+      include-in-header:
+        - mathjax-config.html
